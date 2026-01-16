@@ -1,0 +1,206 @@
+body {
+    background: linear-gradient(350deg, #282c6b, rgb(31, 33, 77));
+    color: rgb(255, 255, 255);
+}
+.cpsTest {
+    width: 800px;
+    height: 1500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;   /* horizontal centering */
+    justify-content: center; /* vertical centering */
+    margin: auto;
+    border-radius: 10px;
+    position: relative;
+    top: 100px;
+}
+
+.skinCps {
+    width: 700px;
+    height: 500px;
+    background-color: #1d1f41;
+    display: flex;
+    flex-direction: column;
+    align-items: center;   /* horizontal centering */
+    justify-content: center; /* vertical centering */
+    margin: auto;
+    border-radius: 10px;
+    position: relative;
+    top: -440px; /* déplace le bloc vers le haut */
+}
+
+.cps {
+    width: 600px;
+    height: 300px; /* hauteur augmentée */
+    background-color: #171934;
+    color:  rgb(255, 255, 255);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    position: relative;
+    top: 20px; /* déplace le bloc vers le haut */
+}
+
+.clk_area {
+    width: 640px;
+    height: 340px; /* hauteur augmentée */
+    background-color: #1d1f41;
+    border: 1px solid #8e92d4;
+    border-radius: 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    position: relative;
+    top: -80px; /* déplace le bloc vers le haut */
+}
+
+.labels-container {
+    display: flex;        /* aligne tous les labels sur une seule ligne */
+    gap: 50px;             /* espace entre eux */
+    position: relative;
+    top: 340px;            /* remonte tout le bloc */
+    justify-content: center; /* centre horizontalement sur la page */
+}
+
+input {
+    border: 1px solid #25284e;
+    border-radius: 5px;
+    background-color: #353868;
+    width: 140px;
+    height: 45px;
+    display: flex;
+    align-items: center;  /* centre le texte verticalement */
+    justify-content: center; /* centre le texte horizontalement */
+}
+
+.boxChoix {
+    display: flex;
+    flex-direction: row;
+    justify-content: center; /* horizontal */
+    border: 1px solid #25284e;
+    border-radius: 5px;
+    width: 50px;
+    height: 30px;
+}
+
+.boxChoix-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.select_Game {
+    width: 80px;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    left: 2%;
+    top: 50%;
+    transform: translateY(-50%);
+    border-radius: 20px;
+    background-color: #171934;
+}
+
+.ChoixGame {
+    position: absolute;
+    background-color: #1d1f41;
+    width: 60px;
+    height: 60px;
+    border-radius: 20px;
+}
+
+#cps_Choix {
+    top: 10px;
+    left: 10px;
+}
+
+#reaction_test_Choix {
+    top: 8dvh;
+    left: 10px;
+}
+
+#cps_espace_choix {
+    top: 15dvh;
+    left: 10px;
+}
+
+.reactTest {
+    width: 800px;
+    height: 1500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;   /* horizontal centering */
+    justify-content: center; /* vertical centering */
+    margin: auto;
+    border-radius: 10px;
+    position: relative;
+    top: -2875px;
+}
+
+.skinReact {
+    width: 700px;
+    height: 500px;
+    background-color: #1d1f41;
+    display: flex;
+    flex-direction: column;
+    align-items: center;   /* horizontal centering */
+    justify-content: center; /* vertical centering */
+    margin: auto;
+    border-radius: 10px;
+    position: relative;
+    top: -440px; /* déplace le bloc vers le haut */
+}
+
+.red {
+    background-color: red;
+}
+
+.green {
+    background-color: green;
+}
+
+.cpsTestEspace {
+    width: 800px;
+    height: 1500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;   /* horizontal centering */
+    justify-content: center; /* vertical centering */
+    margin: auto;
+    border-radius: 10px;
+    position: relative;
+    top: -1400px;
+}
+
+.skinCpsEspace {
+    width: 700px;
+    height: 500px;
+    background-color: #1d1f41;
+    display: flex;
+    flex-direction: column;
+    align-items: center;   /* horizontal centering */
+    justify-content: center; /* vertical centering */
+    margin: auto;
+    border-radius: 10px;
+    position: relative;
+    top: -440px; /* déplace le bloc vers le haut */
+}
+
+.cpsEspace {
+    width: 600px;
+    height: 300px; /* hauteur augmentée */
+    background-color: #171934;
+    color:  rgb(255, 255, 255);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    position: relative;
+    top: 20px; /* déplace le bloc vers le haut */
+}

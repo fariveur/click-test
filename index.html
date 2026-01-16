@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>CPS🖱️</title>
+    <!-- Inclusion du fichier css pour le style du jeu -->
+    <link rel="stylesheet" href="style/style.css">
+
+    <!-- Inclusion des 3 scripts nécessaires pour faire fonctionner le jeu -->
+    <!-- Attention, l'ordre des fichiers js est important.  -->
+    <script src="scripts/scriptReact.js" defer></script>
+    <script src="scripts/scriptCps_espace.js" defer></script>
+    <script src="scripts/scriptCps.js" defer></script>
+    <script src="scripts/main.js" defer></script>
+</head>
+
+<body>
+    <div class="select_Game">
+        <input id="cps_Choix" class="ChoixGame" type="button" value="cps"/>
+        <input id="reaction_test_Choix" class="ChoixGame" type="button" value="Reactivite"/>
+        <input id="cps_espace_choix" class="ChoixGame" type="button" value="spacebar clicker"/>
+    </div>
+    <div class="cpsTest">
+        <div class="content">
+            <p>Cliqués le plus de fois possible</p>
+            <div class="boxChoix-container">
+                <input class="boxChoix boxChoix-10" type="button" value="10sec"/>
+                <input class="boxChoix boxChoix-30" type="button" value="30sec"/>
+                <input class="boxChoix boxChoix-60" type="button" value="60sec"/>
+            </div>
+        </div>
+        <div class="skinCps">
+            <div class="labels-container">
+                <input type="text" id="cpsTime" value="Durée : 10 sec" readonly/>
+                <input type="text" id="cpsClique_s" value="Cliques/s : " readonly/>
+                <input type="text" id="cpsScore" value="Score :" readonly/>
+            </div>
+            <div class="clk_area">
+                <input class="cps" type="button" value="Cliqué ici pour commencer"/> 
+            </div>
+        </div>
+    </div>
+    <div class="cpsTestEspace">
+        <div class="content">
+            <p>Cliqués le plus de fois possible avec la touche espace</p>
+            <div class="boxChoix-container">
+                <input class="boxChoix boxChoixEspace-10" type="button" value="10sec"/>
+                <input class="boxChoix boxChoixEspace-30" type="button" value="30sec"/>
+                <input class="boxChoix boxChoixEspace-60" type="button" value="60sec"/>
+            </div>
+        </div>
+        <div class="skinCpsEspace">
+            <div class="labels-container">
+                <input type="text" id="cpsTimeEspace" value="Durée : 10 sec" readonly/>
+                <input type="text" id="cpsEspace_s" value="Cliques/s : " readonly/>
+                <input type="text" id="cpsScoreEspace" value="Score :" readonly/>
+            </div>
+            <div class="clk_area">
+                <input
+                    class="cpsEspace"
+                    id="spaceBar"
+                    type="button"
+                    value="APPUYEZ SUR ESPACE / TAP 👆"
+                /> 
+            </div>
+        </div>
+    </div>
+     <div class="reactTest">
+        <div class="content">
+            <p>Cliquez pour commencer !</p>
+        </div>
+        <div class="skinReact">
+            <div class="labels-container">
+                <input type="text" id="actualiTime" value="Temp :" readonly/>
+                <input type="text" id="bestTime" value="Meillieur temp :" readonly/>
+            </div>
+            <div class="clk_area" id="reactZone">
+                <input class="cps" id="helpLabel" type="button" value="Cliqué ici pour commencer"/> 
+            </div>
+        </div>
+    </div>
+</body>
